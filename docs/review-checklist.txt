@@ -1,1 +1,1 @@
-checks=diff,run
+checks=diff,run,scope
