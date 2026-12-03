@@ -1,1 +1,1 @@
-checks=diff
+checks=diff,run
